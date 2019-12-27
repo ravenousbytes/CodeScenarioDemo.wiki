@@ -1,10 +1,11 @@
-# Development Tools
+# Getting Started
+## Development Tools
 * Visual Studio 2017 Community
 * SQL Server Developer Edition
 * SQL Server Management Studio
 * Postman
 
-# NuGet Packages
+## NuGet Packages
 * AutoFac
 * NewtonSoft
 * EntityFramework
